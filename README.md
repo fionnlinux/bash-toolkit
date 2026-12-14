@@ -1,34 +1,32 @@
 # bash-toolkit
 
-A collection of Bash scripts for Linux system administration and automation. Written to be readable, well-commented, and aligned with real sysadmin workflows — built and tested on Fedora and AlmaLinux.
+Small Bash scripts I write while learning Bash, starting with a quick
+system info check. Written and tested on Fedora KDE.
 
 ## Structure
 
-| Directory | Purpose | Status |
-| :--- | :--- | :--- |
-| [`system/`](./system/) | System information and status reporting | Active |
-| `network/` | Network diagnostics and utilities | Planned |
-| `monitoring/` | Log parsing, uptime, and alerting | Planned |
-| `utils/` | General purpose tools | Planned |
+| Directory | What's in it |
+| :--- | :--- |
+| [`system/`](./system/) | Scripts that show information about the system |
 
-Scripts from the later parts of my planned Learning Bash series on [fionnlinux.com](https://fionnlinux.com) will land here as the series progresses.
-
-## Current Scripts
+## Scripts
 
 ### system/
-- **system-info.sh** — displays hostname, uptime, kernel version, disk usage, and free memory.
+
+- **system-info.sh**: shows the hostname, uptime, kernel version, disk
+  usage and free memory.
 
 ## Conventions
 
-- Every script starts with a header comment: filename, description, usage, requirements, and example output
+- Every script starts with a header comment: file name, description,
+  usage, requirements and example output
 - Comments explain why, not just what
 - Scripts are checked with ShellCheck
 
 ## Requirements
 
-- Fedora or any RHEL-compatible distribution (AlmaLinux, RHEL)
-- Bash
-- Standard GNU coreutils (`awk`, `df`, `free`)
+- Linux with Bash
+- `awk`, `df` and `free`, which come with most distros
 - ShellCheck (optional, for checking scripts)
 
 ## Usage
@@ -40,12 +38,10 @@ chmod +x system/system-info.sh
 ./system/system-info.sh
 ```
 
-Shortcuts for these scripts live in the `aliases/` directory of my [dotfiles](https://github.com/fionnlinux/dotfiles).
+Shortcuts for these scripts live in the `aliases/` folder of my
+[dotfiles](https://github.com/fionnlinux/dotfiles).
 
 ## Mirror
 
-This repository is mirrored to [Codeberg](https://codeberg.org/fionnlinux/bash-toolkit).
-
-## Author
-
-[fionnlinux](https://github.com/fionnlinux) — learning Bash and Linux in public. Corrections welcome.
+This repository is mirrored to
+[Codeberg](https://codeberg.org/fionnlinux/bash-toolkit).
